@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Ethereal Wedding Invitation",
+  "description": "A premium, interactive digital wedding invitation with a romantic aesthetic, love timeline, photo gallery, and real-time wish wall.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
